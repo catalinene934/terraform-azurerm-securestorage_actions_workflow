@@ -32,7 +32,7 @@ resource "azurerm_resource_group" "rg" {
 module "securestorage_actions" {
   source  = "app.terraform.io/catalin-org/securestorage_actions/azurerm"
   version = "2.0.2"
-  # insert required variables here
+  # insert required variables here#
   location             = azurerm_resource_group.rg.location
   resource_group_name  = azurerm_resource_group.rg.name
   storage_account_name = "rgasaf31431"
